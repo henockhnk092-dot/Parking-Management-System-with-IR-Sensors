@@ -1,43 +1,34 @@
 # Parking Management System with IR Sensors
 
-> Project demonstrating technical skills and practical implementation
+> **Project demonstrating technical skills and practical implementation**
 
-## 📋 Table of Contents
-- [Overview](#overview)
-- [Technologies](#technologies)
-- [Features](#features)
-- [Technical Skills](#technical-skills)
-- [External Links](#external-links)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Status](#project-status)
-- [Keywords](#keywords)
+---
 
-## 🎯 Overview
-
-**Project Name:** Parking Management System with IR Sensors
+## 📋 Overview
 
 **Categories:** IoT/Embedded Systems
 
+**Technologies:** Multiple Technologies
+
 **Project Period:** June 2025 - June 2025
 
-**Status:** Completed and Maintained
+**Status:** Completed and Maintained | **Last Updated:** June 2025
 
-**Last Updated:** June 2025
+---
 
-### Description
+## 🚀 Description
 
 Project demonstrating technical skills and practical implementation
 
-## 🚀 Technologies
+---
 
-Multiple Technologies
-
-## ✨ Features
+## 💡 Project Highlights
 
 - Successfully developed and deployed Parking Management System with IR Sensors
 - Implemented using Multiple Technologies
 - Demonstrated proficiency in IoT/Embedded Systems
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -50,34 +41,20 @@ Multiple Technologies
 - Version Control (Git/GitHub)
 - Project Management
 
-## 🔗 External Links
+---
 
-Video Tutorials/Demos (YouTube):
-- https://www.youtube.com/playlist?list=PLrZbkNpNVSwwis9MCYeablkm3_YLgTaWw
+## 🔗 Links & Resources
 
-## 📦 Installation
+### 📺 Video Tutorials
+- [https://www.youtube.com/playlist?list=PLrZbkNpNVSwwis9MCYeablkm3_YLgTaWw](https://www.youtube.com/playlist?list=PLrZbkNpNVSwwis9MCYeablkm3_YLgTaWw)
 
-```bash
-# Clone the repository
-git clone https://github.com/HorizonHnk/Parking-Management-System-with-IR-Sensors
+---
 
-# Navigate to the project directory
-cd Parking-Management-System-with-IR-Sensors
+## 📦 Repository
 
-# Install dependencies (if applicable)
-# npm install
-# or
-# pip install -r requirements.txt
-```
+**GitHub:** [https://github.com/HorizonHnk/Parking-Management-System-with-IR-Sensors](https://github.com/HorizonHnk/Parking-Management-System-with-IR-Sensors)
 
-## 💻 Usage
-
-Please refer to the project-specific documentation for detailed usage instructions.
-
-## 📊 Project Status
-
-- **Status:** Completed and Maintained
-- **Last Updated:** June 2025
+---
 
 ## 🏷️ Keywords
 
@@ -90,16 +67,8 @@ Multiple Technologies, IoT/Embedded Systems, Software Development, Computer Engi
 **Henock Mukonkole (HorizonHnk)**
 
 - GitHub: [@henockhnk092-dot](https://github.com/henockhnk092-dot/)
-- Portfolio: [86 Technical Projects](https://github.com/henockhnk092-dot/)
-
-## 📄 License
-
-This project is part of my professional portfolio. Please contact me for licensing information.
-
-## 🤝 Contributing
-
-This is a portfolio project, but feedback and suggestions are always welcome!
+- Portfolio: [90 Technical Projects](https://github.com/henockhnk092-dot/)
 
 ---
 
-*Generated as part of HorizonHnk's GitHub Portfolio Restoration Project*
+*Part of my professional portfolio showcasing expertise in IoT/Embedded Systems*
